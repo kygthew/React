@@ -1,0 +1,39 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap");
+
+:root {
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --surface-soft: #f7f5ff;
+  --surface-muted: #f1eefb;
+  --border: #e6e2f3;
+  --border-strong: #d4cdee;
+  --text: #14162a;
+  --text-soft: #3b3d5c;
+  --muted: #6b6c8a;
+  --purple: #9668ff;
+  --purple-strong: #7446e8;
+  --pink: #fa709a;
+  --pink-strong: #e0416f;
+  --mint: #8cf0cf;
+  --mint-strong: #0e8f6c;
+  --peach: #ffc38b;
+  --danger: #d63c5e;
+  --danger-soft: #fdecf1;
+  --success-soft: #e6f9f2;
+  --warning: #b7791f;
+  --warning-soft: #fff5e6;
+  --dark: #14162a;
+  --dark-2: #1b1835;
+  --gradient-brand: linear-gradient(140deg, var(--pink), var(--purple), #6ee7d5);
+  --gradient-button: linear-gradient(110deg, #8655fa, #bd52e9 65%, #f36b9c);
+  --gradient-text: linear-gradient(95deg, #c5a4ff, #fa709a 60%, #ffc38b);
+  --shadow-sm: 0 1px 2px rgba(20, 22, 42, 0.06);
+  --shadow-md: 0 8px 24px rgba(54, 37, 110, 0.08);
+  --shadow-lg: 0 24px 60px rgba(20, 22, 42, 0.18);
+  --radius-sm: 9px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --font-display: "Space Grotesk", "DM Sans", sans-serif;
+  --page-width: 1240px;
+}
