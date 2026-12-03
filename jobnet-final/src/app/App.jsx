@@ -3,7 +3,7 @@ import AuthProvider from "../context/AuthProvider";
 import FavoritesProvider from "../context/FavoritesProvider";
 import ToastProvider from "../context/ToastProvider";
 import { router } from "./router";
-
+//new
 function App() {
   return (
     <ToastProvider>

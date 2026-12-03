@@ -2,9 +2,6 @@
 
 JobNet helps students and juniors find internships and first jobs. Users search 160 vacancies, build several resumes, see a **match score** between each resume and a vacancy, apply in one click and track every application from *applied* to *offer*. It is an installable PWA that keeps working offline.
 
-**Live demo:** `https://<your-project>.vercel.app`
-**Repository:** `https://github.com/<you>/jobnet`
-
 ## Features
 
 - **React Router 7**: nested routes, shared `RootLayout`, dynamic `/jobs/:jobId`, protected and guest-only routes, custom 404 page, 10 pages lazy-loaded with `React.lazy` + `Suspense`
